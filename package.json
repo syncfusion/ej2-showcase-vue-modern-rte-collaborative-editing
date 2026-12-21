@@ -1,0 +1,46 @@
+{
+    "name": "@syncfusion/ej2-vue-modern-rte-collab-editing",
+    "private": true,
+    "version": "1.0.0",
+    "description": "EJ2 Vue RichTextEditorUI - Collaborative Editing",
+    "author": "Syncfusion Inc.",
+    "license": "SEE LICENSE IN license",
+    "scripts": {
+        "dev": "vite",
+        "build": "vue-tsc -b && vite build",
+        "preview": "vite preview",
+        "ci-publish": "gulp publish-sample",
+        "hide-license": "gulp hide-license"
+    },
+    "dependencies": {
+        "@syncfusion/ej2-base": "*",
+        "@syncfusion/ej2-richtexteditor-ui": "*",
+        "@syncfusion/ej2-vue-richtexteditor-ui": "*",
+        "@syncfusion/ej2-layouts": "*",
+        "@syncfusion/ej2-buttons": "*",
+        "@syncfusion/ej2-dropdowns": "*",
+        "@syncfusion/ej2-inputs": "*",
+        "@syncfusion/ej2-lists": "*",
+        "@syncfusion/ej2-navigations": "*",
+        "@syncfusion/ej2-popups": "*",
+        "@syncfusion/ej2-splitbuttons": "*",
+        "@syncfusion/ej2-vue-buttons": "*",
+        "@syncfusion/ej2-vue-inputs": "*",
+        "@syncfusion/ej2-vue-navigations": "*",
+        "@syncfusion/ej2-vue-splitbuttons": "*",
+        "@syncfusion/ej2-tailwind3-theme": "*",
+        "y-protocols": "^1.0.7",
+        "y-websocket": "^3.0.0",
+        "yjs": "^13.6.30",
+        "vue": "^3.5.30"
+    },
+    "devDependencies": {
+        "@syncfusion/ej2-showcase-helper": "*",
+        "@types/node": "^24.12.0",
+        "@vitejs/plugin-vue": "^6.0.5",
+        "@vue/tsconfig": "^0.9.0",
+        "typescript": "~5.9.3",
+        "vite": "^8.0.1",
+        "vue-tsc": "^3.2.5"
+    }
+}
